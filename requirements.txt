@@ -4,3 +4,4 @@ matplotlib==3.7.1
 seaborn==0.12.2
 python-binance==1.0.16
 tqdm==4.65.0
+selenium>=4.10.0
